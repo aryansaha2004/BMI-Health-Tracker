@@ -1,0 +1,108 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <!-- App -->
+    <string name="app_name">BMI &amp; Health Tracker</string>
+
+    <!-- Main Screen -->
+    <string name="bmi_calculator">BMI Calculator</string>
+    <string name="calculate_bmi_subtitle">Calculate your Body Mass Index</string>
+
+    <string name="full_name">Full Name</string>
+    <string name="age">Age</string>
+    <string name="gender">Gender</string>
+    <string name="height_cm">Height (cm)</string>
+    <string name="weight_kg">Weight (kg)</string>
+
+    <string name="enter_name">Enter your name</string>
+    <string name="enter_age">Enter your age</string>
+    <string name="height_example">Example: 170</string>
+    <string name="weight_example">Example: 65</string>
+
+    <string name="male">Male</string>
+    <string name="female">Female</string>
+    <string name="not_specified">Not Specified</string>
+
+    <string name="calculate_bmi">Calculate BMI</string>
+    <string name="reset">Reset</string>
+
+    <!-- Result Screen -->
+    <string name="result_title">BMI Result</string>
+    <string name="result_subtitle">Here is your BMI health result</string>
+
+    <string name="hello_name_default">Hello</string>
+    <string name="your_bmi">Your BMI</string>
+    <string name="default_bmi">0.00</string>
+
+    <string name="underweight_short">Underweight</string>
+    <string name="normal_short">Normal</string>
+    <string name="overweight_short">Overweight</string>
+    <string name="obese_short">Obese</string>
+
+    <string name="healthy_weight_range">Healthy Weight Range</string>
+    <string name="default_weight_range">0.0 kg - 0.0 kg</string>
+
+    <string name="personal_details">Personal Details</string>
+    <string name="default_details">Age: 0 | Gender: Not Specified</string>
+
+    <string name="health_tip_title">Health Tip</string>
+    <string name="default_health_tip">Maintain a balanced diet and regular physical activity.</string>
+
+    <!-- BMI Categories -->
+    <string name="underweight">Underweight</string>
+    <string name="normal_weight">Normal Weight</string>
+    <string name="overweight">Overweight</string>
+    <string name="obese">Obese</string>
+    <string name="default_category">Normal Weight</string>
+
+    <!-- Health Tips -->
+    <string name="tip_underweight">Try to maintain a balanced diet and healthy weight gain.</string>
+    <string name="tip_normal">Great! Maintain a balanced diet and regular physical activity.</string>
+    <string name="tip_overweight">Consider regular exercise and a balanced, healthy diet.</string>
+    <string name="tip_obese">Regular physical activity and a healthy diet are recommended.</string>
+
+    <!-- Validation Errors -->
+    <string name="error_name">Please enter your name</string>
+    <string name="error_age">Please enter a valid age</string>
+    <string name="error_height">Please enter a valid height</string>
+    <string name="error_weight">Please enter a valid weight</string>
+
+    <!-- Messages -->
+    <string name="reset_success">Fields have been reset</string>
+    <string name="bmi_saved">BMI result saved to history</string>
+
+    <!-- History -->
+    <string name="bmi_history">BMI History</string>
+    <string name="history_subtitle">View your previous BMI results</string>
+    <string name="no_bmi_history">No BMI History Yet</string>
+    <string name="history_empty_message">Your BMI calculation history will appear here.</string>
+
+    <!-- Profile -->
+    <string name="my_profile">My Profile</string>
+    <string name="profile_subtitle">Your health information</string>
+    <string name="personal_information">Personal Information</string>
+    <string name="profile_name">Name</string>
+    <string name="profile_age">Age</string>
+    <string name="profile_gender">Gender</string>
+    <string name="latest_bmi">Latest BMI</string>
+
+    <!-- Profile Messages -->
+    <string name="no_profile_information">No Profile Information</string>
+    <string name="create_profile_first">Calculate your BMI first to create your profile.</string>
+    <string name="no_bmi_calculation_yet">No BMI calculation yet.</string>
+
+    <!-- Profile Setup -->
+    <string name="profile_setup_title">Set Up Your Profile</string>
+    <string name="profile_setup_subtitle">Enter your personal information</string>
+    <string name="save_profile">SAVE PROFILE</string>
+    <string name="back">BACK</string>
+
+    <!-- Bottom Navigation -->
+    <string name="home">Home</string>
+    <string name="history">History</string>
+    <string name="profile">Profile</string>
+
+    <!-- Footer -->
+    <string name="bmi_footer">Your health, your responsibility</string>
+
+</resources>

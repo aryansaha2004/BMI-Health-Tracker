@@ -1,0 +1,169 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="#F5F7FA">
+
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:padding="20dp">
+
+            <!-- Title -->
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="@string/profile_setup_title"
+                android:textColor="#172B4D"
+                android:textSize="30sp"
+                android:textStyle="bold"
+                android:gravity="center"
+                android:layout_marginTop="20dp" />
+
+            <!-- Subtitle -->
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="@string/profile_setup_subtitle"
+                android:textColor="#667085"
+                android:textSize="15sp"
+                android:gravity="center"
+                android:layout_marginTop="6dp"
+                android:layout_marginBottom="25dp" />
+
+            <!-- Profile Card -->
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:padding="22dp"
+                android:background="@drawable/result_card_background"
+                android:elevation="5dp">
+
+                <!-- Full Name -->
+
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="@string/full_name"
+                    android:textColor="#344054"
+                    android:textSize="14sp"
+                    android:textStyle="bold" />
+
+                <EditText
+                    android:id="@+id/etProfileName"
+                    android:layout_width="match_parent"
+                    android:layout_height="55dp"
+                    android:hint="@string/enter_name"
+                    android:textColor="#172B4D"
+                    android:inputType="textPersonName"
+                    android:autofillHints="name"
+                    android:paddingStart="15dp"
+                    android:paddingEnd="15dp"
+                    android:layout_marginTop="7dp" />
+
+                <!-- Age -->
+
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="@string/age"
+                    android:textColor="#344054"
+                    android:textSize="14sp"
+                    android:textStyle="bold"
+                    android:layout_marginTop="18dp" />
+
+                <EditText
+                    android:id="@+id/etProfileAge"
+                    android:layout_width="match_parent"
+                    android:layout_height="55dp"
+                    android:hint="@string/enter_age"
+                    android:textColor="#172B4D"
+                    android:inputType="number"
+                    android:autofillHints="none"
+                    android:paddingStart="15dp"
+                    android:paddingEnd="15dp"
+                    android:layout_marginTop="7dp" />
+
+                <!-- Gender -->
+
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="@string/gender"
+                    android:textColor="#344054"
+                    android:textSize="14sp"
+                    android:textStyle="bold"
+                    android:layout_marginTop="18dp" />
+
+                <RadioGroup
+                    android:id="@+id/rgProfileGender"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="horizontal"
+                    android:layout_marginTop="5dp">
+
+                    <RadioButton
+                        android:id="@+id/rbProfileMale"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="@string/male"
+                        android:textColor="#172B4D"
+                        android:textSize="15sp"
+                        android:layout_marginEnd="25dp" />
+
+                    <RadioButton
+                        android:id="@+id/rbProfileFemale"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="@string/female"
+                        android:textColor="#172B4D"
+                        android:textSize="15sp" />
+
+                </RadioGroup>
+
+                <!-- Save Profile -->
+
+                <Button
+                    android:id="@+id/btnSaveProfile"
+                    android:layout_width="match_parent"
+                    android:layout_height="55dp"
+                    android:text="@string/save_profile"
+                    android:textColor="#FFFFFF"
+                    android:textSize="16sp"
+                    android:textStyle="bold"
+                    android:backgroundTint="#172B4D"
+                    android:layout_marginTop="28dp" />
+
+                <!-- Back -->
+
+                <Button
+                    android:id="@+id/btnBack"
+                    android:layout_width="match_parent"
+                    android:layout_height="55dp"
+                    android:text="@string/back"
+                    android:textColor="#172B4D"
+                    android:textSize="16sp"
+                    android:textStyle="bold"
+                    android:backgroundTint="#E4E7EC"
+                    android:layout_marginTop="10dp" />
+
+            </LinearLayout>
+
+        </LinearLayout>
+
+    </ScrollView>
+
+</LinearLayout>
